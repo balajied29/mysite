@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono } from "next/font/google";
+import { Host_Grotesk } from "next/font/google";
 import Link from "next/link";
 import NavLinks from "@/components/NavLinks";
-import MouseGlow from "@/components/MouseGlow";
 import "./globals.css";
 import { siteConfig } from "@/lib/config";
 
-const ibmPlexMono = IBM_Plex_Mono({
-  variable: "--font-mono",
+const hostGrotesk = Host_Grotesk({
+  variable: "--font-sans",
   subsets: ["latin"],
-  weight: ["400", "500", "700"],
+  weight: ["400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
@@ -64,7 +63,7 @@ const jsonLd = {
 
 function Nav() {
   return (
-    <nav style={{ borderBottom: "1px solid var(--divider)" }}>
+    <nav>
       <div className="container">
         <div className="nav-inner">
           <Link href="/" style={{ fontSize: "18px", lineHeight: 1, display: "block" }}>
@@ -95,7 +94,7 @@ function Footer() {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={ibmPlexMono.variable}>
+    <html lang="en" className={hostGrotesk.variable}>
       <head>
         <script
           type="application/ld+json"
@@ -103,7 +102,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body style={{ display: "flex", flexDirection: "column", minHeight: "100vh" }}>
-        <MouseGlow />
         <Nav />
         <main style={{ flex: 1 }}>{children}</main>
         <Footer />

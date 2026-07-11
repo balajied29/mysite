@@ -84,7 +84,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                 )}
 
                 {section.code && (
-                  <pre style={{ background: "var(--divider)", border: "1px solid #2a2a2a", borderRadius: "4px", padding: "16px 20px", fontSize: "12px", lineHeight: "1.7", color: "var(--accent)", overflowX: "auto", marginBottom: section.bullets || section.stat || section.table || section.list ? "20px" : 0, whiteSpace: "pre" }}>
+                  <pre style={{ background: "var(--code-bg)", border: "1px solid var(--divider)", borderRadius: "4px", padding: "16px 20px", fontSize: "12px", lineHeight: "1.7", color: "var(--accent)", overflowX: "auto", marginBottom: section.bullets || section.stat || section.table || section.list ? "20px" : 0, whiteSpace: "pre" }}>
                     <code>{section.code}</code>
                   </pre>
                 )}
