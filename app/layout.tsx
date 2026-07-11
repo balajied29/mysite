@@ -67,8 +67,8 @@ function Nav() {
     <nav style={{ borderBottom: "1px solid var(--divider)" }}>
       <div className="container">
         <div className="nav-inner">
-          <Link href="/" style={{ fontWeight: 700, fontSize: "14px" }}>
-            Balajied Sungoh
+          <Link href="/" style={{ fontSize: "18px", lineHeight: 1, display: "block" }}>
+            ●
           </Link>
           <NavLinks />
         </div>
