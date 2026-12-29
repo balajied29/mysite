@@ -1,16 +1,6 @@
-"use client";
-
-import { motion } from "framer-motion";
 import { ReactNode } from "react";
 
+/** Fade-in done in CSS, so the page still shows if scripts fail or are slow. */
 export default function AnimatedPage({ children }: { children: ReactNode }) {
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 12 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.35, ease: [0.25, 0.1, 0.25, 1] as [number, number, number, number] }}
-    >
-      {children}
-    </motion.div>
-  );
+  return <div className="rise">{children}</div>;
 }

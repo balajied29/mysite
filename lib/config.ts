@@ -5,6 +5,7 @@ export const siteConfig = {
   description:
     "Founder and multifaceted creative based in Shillong, Meghalaya. Running OnlyBees — technology, design, and growth across events, governance, hospitality, and travel in Northeast India.",
   handle: "@itsbalajied",
+  email: "business@onlybees.in",
   keywords: [
     "Balajied Sungoh",
     "OnlyBees",

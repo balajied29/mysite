@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-import { Host_Grotesk } from "next/font/google";
-import Link from "next/link";
-import NavLinks from "@/components/NavLinks";
+import { Geist_Mono, Host_Grotesk } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/lib/config";
 
@@ -10,6 +8,8 @@ const hostGrotesk = Host_Grotesk({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
 });
+
+const geistMono = Geist_Mono({ variable: "--font-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -28,14 +28,14 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: siteConfig.title,
     description: siteConfig.description,
-    images: [{ url: "/pfp.png", width: 1200, height: 630, alt: "Balajied Sungoh" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Balajied Sungoh" }],
   },
   twitter: {
     card: "summary_large_image",
     title: siteConfig.title,
     description: siteConfig.description,
     creator: siteConfig.handle,
-    images: ["/pfp.png"],
+    images: ["/og.jpg"],
   },
   robots: {
     index: true,
@@ -50,7 +50,7 @@ const jsonLd = {
   "@type": "Person",
   name: "Balajied Sungoh",
   url: siteConfig.url,
-  image: `${siteConfig.url}/pfp.png`,
+  image: `${siteConfig.url}/avatar.jpg`,
   jobTitle: "Founder & Creative Director",
   worksFor: { "@type": "Organization", name: "OnlyBees", url: "https://onlybees.in" },
   address: { "@type": "PostalAddress", addressLocality: "Shillong", addressRegion: "Meghalaya", addressCountry: "IN" },
@@ -61,40 +61,17 @@ const jsonLd = {
   ],
 };
 
-function Nav() {
-  return (
-    <nav>
-      <div className="container">
-        <div className="nav-inner">
-          <Link href="/" style={{ fontSize: "18px", lineHeight: 1, display: "block" }}>
-            ●
-          </Link>
-          <NavLinks />
-        </div>
-      </div>
-    </nav>
-  );
-}
-
 function Footer() {
   return (
-    <footer style={{ borderTop: "1px solid var(--divider)", marginTop: "96px" }}>
-      <div className="container" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", paddingTop: "20px", paddingBottom: "32px", fontSize: "12px", flexWrap: "wrap", gap: "12px" }}>
-        <div style={{ display: "flex", gap: "20px", flexWrap: "wrap" }}>
-          <a href="https://github.com/balajied29" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://x.com/itsbalajied" target="_blank" rel="noopener noreferrer">X</a>
-          <a href="https://www.linkedin.com/in/balajied/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="mailto:business@onlybees.in">Contact</a>
-        </div>
-        <span style={{ color: "var(--muted)" }}>© 2026</span>
-      </div>
+    <footer className="footer">
+      <p>© 2026 Balajied Sungoh</p>
     </footer>
   );
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={hostGrotesk.variable}>
+    <html lang="en" className={`${hostGrotesk.variable} ${geistMono.variable}`}>
       <head>
         <script
           type="application/ld+json"
@@ -102,7 +79,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body style={{ display: "flex", flexDirection: "column", minHeight: "100vh" }}>
-        <Nav />
         <main style={{ flex: 1 }}>{children}</main>
         <Footer />
       </body>
