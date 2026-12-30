@@ -25,29 +25,9 @@ export const work: { name: string; copy: string; href: string }[] = [
     href: "https://onlybees.in/",
   },
   {
-    name: "PRIME DSPP",
-    copy: "Meghalaya's doorstep services marketplace. Find a verified professional nearby, book and pay online.",
-    href: "https://primedspp.com/",
-  },
-  {
-    name: "PRIME Meghalaya",
-    copy: "The online portal for the Government of Meghalaya's entrepreneurship programme.",
-    href: "https://www.primemeghalaya.com/",
-  },
-  {
-    name: "Shillong Literary Festival",
-    copy: "Registration, speakers, daily programme and a live stream, with an archive going back to 2021.",
-    href: "https://shillonglitfest.com/",
-  },
-  {
     name: "CLTR",
     copy: "A culture and live entertainment brand based in Shillong.",
     href: "https://www.instagram.com/cltr.events/",
-  },
-  {
-    name: "Cherry Blossom Dome Stage",
-    copy: "Curated the DJs for the 2025 dome stage at the Shillong Cherry Blossom Festival.",
-    href: "https://www.instagram.com/p/DQePpY5k0Wv/",
   },
   {
     name: "Lum Travels",

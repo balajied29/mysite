@@ -1,5 +1,5 @@
 export const siteConfig = {
-  url: "https://balajied.com",
+  url: "https://balajiedsungoh.com",
   name: "Balajied Sungoh",
   title: "Balajied Sungoh — Founder & Creative, Shillong",
   description:
